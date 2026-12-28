@@ -1,60 +1,49 @@
 <p align="center">
-  <a href="https://hawerjamon.github.io/ai-character/">
-    <img src="https://github.com/hawerjamon/ai-character/raw/main/docs/assets/banner.svg" alt="AI Character" width="840">
-  </a>
+  <a href="https://hawerjamon.github.io/claude-prompts/"><img src="docs/assets/banner.svg" alt="Claude提示词" width="100%"></a>
 </p>
 
-<a href="https://hawerjamon.github.io/ai-character/">⬆️ Open the AI Character website</a>
+<p align="center"><a href="https://hawerjamon.github.io/claude-prompts/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
-<h1 align="center">AI Character</h1>
+<div align="center">
 
-<p align="center"><em>AI character toolkit: build character cards (name, traits, voice, scenario) and export prompts for roleplay agents.</em></p>
+# Claude提示词
+
+**Claude Code skill: hand-drawn style prompt recipes**
+
+🔥 **Claude提示词** — self-tested · always-latest releases + free beta
+
+[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/hawerjamon/claude-prompts/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-claude-prompts-7c3aed?style=flat-square)](https://github.com/hawerjamon/claude-prompts)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
 
 ---
 
-## What it does
+## 它是什么
 
+Claude Code skill: hand-drawn style prompt recipes — Claude提示词 工具。内置手绘画风配方；Claude Code skill 格式；一键产出可复制提示词。
 
-Across the virtual-persona engineering landscape, builders consult ai-character as a consolidated reference archive packaging notable community repositories for interactive companions and digital avatars. Organized release captures preserve runnable dialogue backends, expressive speech-synthesis bridges, and memory-backed roleplay interfaces together, helping developers compare architectural patterns within the ai-character stack without chasing scattered upstream forks.
+- 内置手绘画风配方
+- Claude Code skill 格式
+- 一键产出可复制提示词
+- 可扩展配方库
 
-## Quick start
+## 快速开始
 
 ```bash
-git clone https://github.com/hawerjamon/ai-character
-cd ai-character
-pip install -r requirements.txt
-python -m ai_character scan
+git clone https://github.com/hawerjamon/claude-prompts
+cd claude-prompts
+python -m claude_prompts list
 ```
 
-## Sample output
+## 常见问题
 
-```text
-ai-town 89 | ai-pose-gallery 84 | AI4Animation 80 | shuohao-skills 76
-```
+**Claude提示词 是什么？** — Claude Code skill: hand-drawn style prompt recipes
+**本地运行吗？** — 是，全部本地。
+**有免费内测吗？** — 有，在 Telegram 群。
 
-## Ecosystem
+## 许可
 
-Top open-source projects in this space (bundled snapshot): ai-town (10,951★), ai-pose-gallery (10,794★), AI4Animation (8,982★), shuohao-skills (7,842★), lieflat-less-ai-tone (11,040★)
-
-## FAQ
-
-**What is an AI character?** — A persona definition used by roleplay/companion agents.
-**Does it call an LLM?** — No — it builds cards and prompts.
-**Is this investment advice?** — No. Educational use only.
-
-## Citation
-
-```bibtex
-@software{ai_character,
-  title = {AI Character},
-  author = {hawerjamon},
-  year = {2026},
-  url = {https://github.com/hawerjamon/ai-character}
-}
-```
-
-Code: https://github.com/hawerjamon/ai-character
-
-## Disclaimer
-
-Educational and informational use only.
+MIT
