@@ -1,23 +1,26 @@
 <!doctype html><html lang="zh"><head><meta charset="utf-8">
-<title>Claude提示词 — Claude Code skill: hand-drawn style prompt recipes</title>
-<meta name="description" content="Claude提示词：Claude Code skill: hand-drawn style prompt recipes。内置手绘画风配方；Claude Code skill 格式。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude提示词 — Claude Code 手绘风格提示词配方（23 套画风）</title>
+<meta name="description" content="Claude提示词（claude-prompts）：Claude Code skill 手绘/插画画风提示词配方——23 套画风（蜡笔/水墨/线条漫画/水粉绘本/纸雕/像素/软胶潮玩），输入内容与画风即输出完整提示词或带参考图的 JSON 调用包。">
 <link rel="canonical" href="https://hawerjamon.github.io/claude-prompts/">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="Claude提示词 — Claude Code skill: hand-drawn style prompt recipes">
-<meta property="og:description" content="Claude提示词：Claude Code skill: hand-drawn style prompt recipes">
+<meta property="og:title" content="Claude提示词 — claude-prompts">
+<meta property="og:description" content="Claude提示词：23 套手绘风格提示词配方">
 <meta property="og:url" content="https://hawerjamon.github.io/claude-prompts/">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"claude-prompts","description":"Claude Code skill: hand-drawn style prompt recipes","applicationCategory":"DeveloperApplication","keywords":"Claude提示词","url":"https://hawerjamon.github.io/claude-prompts/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"claude-prompts","description":"Claude Code skill: hand-drawn style prompt recipes","applicationCategory":"DeveloperApplication","keywords":"Claude提示词, claude prompts","url":"https://hawerjamon.github.io/claude-prompts/"}</script>
 <style>body{margin:0;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;background:#0d1117;color:#e6edf3}header{padding:14px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #30363d}.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#1f6feb;color:#fff;font-size:12px;text-decoration:none;margin-left:6px}main{max-width:920px;margin:0 auto;padding:36px 20px}h1{font-size:34px;margin:0 0 8px}h2{margin-top:34px;border-bottom:1px solid #30363d;padding-bottom:6px}code,pre{background:#161b22;border-radius:6px}pre{padding:14px;overflow:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:14px}footer{border-top:1px solid #30363d;padding:20px;text-align:center;color:#8b949e;font-size:12px}a{color:#58a6ff}</style></head><body>
 <header><b>claude-prompts</b><span><a class="pill" href="https://t.me/DHSpojia">Group DHSpojia</a><a class="pill" href="https://t.me/YYshentou">Channel YYshentou</a><a href="https://t.me/yyexe" aria-label="Telegram @yyexe">✈</a> <a href="#" title="Discord: yyexee (click to copy)" onclick="navigator.clipboard.writeText('yyexee');return false">🎮</a></span></header>
 <main>
-<h1>Claude提示词</h1><p><b>Claude Code skill: hand-drawn style prompt recipes</b></p>
-<p>🔥 Claude提示词 — self-tested · always-latest releases + free beta channel</p>
+<h1>Claude提示词 · claude-prompts</h1>
+<p><b>Claude Code skill：23 套手绘 / 插画画风提示词配方</b></p>
 <h2>What it does</h2>
-<div class="cards"><div class="card">内置手绘画风配方</div><div class="card">Claude Code skill 格式</div><div class="card">一键产出可复制提示词</div><div class="card">可扩展配方库</div></div>
+<div class="cards"><div class="card">23 套画风配方（蜡笔 / 水墨 / 线条漫画 / 水粉绘本 / 纸雕 / 像素 / 软胶潮玩）</div><div class="card">5 步协议：定画风 → 取配方 → 填占位符 → 处理比例 → 输出 prompt</div><div class="card">输出完整提示词或带参考图的 JSON 调用包</div><div class="card">参考图 SHA-256 校验，按需下载</div></div>
 <h2>Quick start</h2><pre><code>git clone https://github.com/hawerjamon/claude-prompts
 cd claude-prompts
-python -m claude_prompts list</code></pre>
-<h2>FAQ</h2><details><summary>Claude提示词 是什么？</summary><p>Claude Code skill: hand-drawn style prompt recipes</p></details><details><summary>本地运行吗？</summary><p>是，全部本地运行。</p></details><details><summary>有免费内测吗？</summary><p>有，在 Telegram 群。</p></details>
+python3 -B scripts/check_skill.py
+python3 -B scripts/render_prompt.py --list
+python3 -B scripts/render_prompt.py 1 --content "一只戴帽子的橘猫" --ratio 16:9</code></pre>
+<h2>FAQ</h2><details open><summary>Claude提示词 是什么？</summary><p>Claude Code skill 格式的手绘/插画风格提示词配方库。</p></details><details open><summary>会直接生图吗？</summary><p>不会。只输出提示词 / JSON 调用包，由你的图像工具执行。</p></details>
 <h2 id="community">Community</h2><p><a href="https://t.me/DHSpojia">Group DHSpojia</a> · <a href="https://t.me/YYshentou">Channel YYshentou</a> · <a href="https://t.me/yyexe">Telegram @yyexe</a> · Discord: yyexee</p>
-</main><footer>Educational use only.</footer></body></html>
+</main><footer>MIT · Adapted from a public MIT project, see NOTICE.</footer></body></html>

@@ -1,0 +1,11 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/threerocks/hand-drawn-styles (MIT License)
+- Changes: renamed project identifiers to claude-prompts, removed sponsor promotion,
+  replaced repository links, rewrote README, added the docs landing page,
+  removed upstream CI / planning / benchmark files.
+- Reference images remain hosted on the upstream public image host (hand-drawn-images.pages.dev)
+  by URL reference; no image binaries were added to this repository.
+- Upstream LICENSE is retained.
